@@ -45,7 +45,7 @@ router.post("/", async (req, res) => {
     }
 
     const result = await ai.models.generateContent({
-      model: "gemini-3.5-flash-lite",
+      model: "Gemini 3.8 Flash TTS",
       contents: `You are HOME360 AI, a friendly home management assistant.
 
 Answer in simple, natural, easy-to-understand language.
